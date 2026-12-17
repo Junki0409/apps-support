@@ -1,0 +1,18 @@
+:root { --cream:#FFF8EC; --ink:#3B2F2A; --coral:#FF6B4A; --leaf:#5C9A5A; --soil:#8B6A4F; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--cream); color:var(--ink); font-family: "Hiragino Maru Gothic ProN","Hiragino Sans","M PLUS Rounded 1c",system-ui,sans-serif; line-height:1.8; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; }
+header.site { display:flex; align-items:center; gap:14px; padding: 18px 20px; max-width:760px; margin:0 auto; }
+header.site img { width:56px; height:56px; border-radius:14px; }
+header.site b { font-size:22px; color:var(--coral); }
+nav.langs { margin: 0 0 18px; display:flex; gap:10px; flex-wrap:wrap; }
+nav.langs a, .btn { display:inline-block; padding:8px 16px; border-radius:999px; border:2px solid var(--soil); color:var(--ink); text-decoration:none; font-weight:700; background:#fff; }
+nav.langs a[aria-current="page"] { background:var(--leaf); color:#fff; border-color:var(--leaf); }
+h1 { font-size: 28px; margin: 8px 0 12px; }
+h2 { font-size: 21px; margin: 32px 0 8px; border-left: 8px solid var(--leaf); padding-left: 10px; }
+li { margin: 4px 0; }
+.note { background:#fff; border:2px dashed var(--soil); border-radius:14px; padding:12px 16px; }
+footer { text-align:center; color:var(--soil); font-size:14px; padding:24px 0; }
+a { color:#2F6F9E; }
+h3 { font-size: 19px; margin: 24px 0 6px; }
+section + section { margin-top: 48px; padding-top: 8px; border-top: 2px dashed var(--soil); }
